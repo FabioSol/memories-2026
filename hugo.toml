@@ -1,0 +1,17 @@
+baseURL = "https://photography.fabiosol.com/memories-2026/"
+title = "Memory book"                                                      # placeholder
+languageCode = "en"
+disableKinds = ["rss", "sitemap"]   # unlisted: no sitemap, no feed
+
+[params]
+  cover = "pilar-surprise-party-DSC_1659"
+
+[module]
+  [[module.imports]]
+    path = "github.com/FabioSol/hugo-photography-memory-book-1"
+
+# Take the theme's outputs (collection.json) and its people taxonomy
+[outputs]
+  _merge = "deep"
+[taxonomies]
+  _merge = "deep"
